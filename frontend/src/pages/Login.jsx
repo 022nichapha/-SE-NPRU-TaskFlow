@@ -24,38 +24,38 @@ export default function Login() {
     container: {
       height: "100vh",
       display: "flex",
-      backgroundColor: "#f0f2f5",
+      backgroundColor: "#1C1C1C", // โทนมืดเหมือนสำนักงานนักสืบ
       fontFamily: "'Kanit', sans-serif",
+      color: "#EEE",
     },
     leftSide: {
       flex: 1,
-      backgroundColor: "#002B5B",
+      backgroundColor: "#2B2B2B",
       display: "flex",
       flexDirection: "column",
       justifyContent: "center",
       alignItems: "center",
-      color: "white",
       padding: "40px",
-      backgroundImage:
-        "linear-gradient(rgba(0, 43, 91, 0.9), rgba(0, 43, 91, 0.9)), url('https://img.pickywallpapers.com/ipad/detective-conan-edogawa.jpg')",
-      backgroundSize: "cover",
-      backgroundPosition: "center",
+      boxShadow: "inset 0 0 50px rgba(0,0,0,0.7)",
     },
     rightSide: {
       flex: 1,
       display: "flex",
       justifyContent: "center",
       alignItems: "center",
-      backgroundColor: "#FFFFFF",
+      backgroundColor: "#333",
     },
     formBox: {
       width: "100%",
       maxWidth: "400px",
       padding: "40px",
       textAlign: "center",
+      backgroundColor: "#1E1E1E",
+      borderRadius: "10px",
+      boxShadow: "0 8px 20px rgba(0,0,0,0.6)",
     },
     title: {
-      color: "#002B5B",
+      color: "#FFD700",
       fontSize: "32px",
       fontWeight: "800",
       marginBottom: "10px",
@@ -65,114 +65,71 @@ export default function Login() {
       padding: "15px",
       margin: "10px 0",
       borderRadius: "8px",
-      border: "2px solid #eee",
+      border: "2px solid #555",
+      backgroundColor: "#2B2B2B",
+      color: "#EEE",
       fontSize: "16px",
       outline: "none",
     },
     button: {
       width: "100%",
       padding: "15px",
-      backgroundColor: "#C62828",
-      color: "white",
+      backgroundColor: "#FFD700",
+      color: "#1C1C1C",
       border: "none",
       borderRadius: "8px",
       cursor: "pointer",
       fontWeight: "bold",
       fontSize: "18px",
       marginTop: "20px",
-      boxShadow: "0 4px 10px rgba(198, 40, 40, 0.3)",
+      boxShadow: "0 4px 10px rgba(255, 215, 0, 0.3)",
     },
-    // สไตล์สำหรับการ์ดเบาะแส
     clueCard: {
-      width: "180px",
-      height: "180px",
-      backgroundColor: "#fff",
+      width: "120px",
+      height: "120px",
+      backgroundColor: "#444",
       borderRadius: "10px",
-      padding: "10px",
-      boxShadow: "0 10px 20px rgba(0,0,0,0.3)",
-      position: "relative",
       display: "flex",
       justifyContent: "center",
       alignItems: "center",
-      overflow: "hidden",
-      border: "3px solid #fff",
-    },
-    clueImg: {
-      width: "100%",
-      height: "100%",
-      objectFit: "cover",
-      borderRadius: "5px",
-    },
-    clueLabel: {
-      position: "absolute",
-      bottom: "10px",
-      left: "10px",
-      backgroundColor: "rgba(198, 40, 40, 0.8)",
-      color: "white",
-      padding: "2px 8px",
-      borderRadius: "5px",
-      fontSize: "12px",
       fontWeight: "bold",
+      fontSize: "14px",
+      color: "#FFD700",
+      margin: "10px",
+      boxShadow: "0 4px 10px rgba(0,0,0,0.5)",
+      textAlign: "center",
+      padding: "10px",
     },
   };
 
   return (
     <div style={styles.container}>
-      {/* ฝั่งซ้าย: กระดานรวบรวมเบาะแส */}
       <div style={styles.leftSide}>
-        <div style={{ display: "flex", gap: "20px", marginBottom: "30px" }}>
-          {/* การ์ดที่ 1: โคนัน */}
-          <div style={{ ...styles.clueCard, transform: "rotate(-10deg)" }}>
-            <img
-              src="https://a1cf74336522e87f135f-2f21ace9a6cf0052456644b80fa06d4f.ssl.cf2.rackcdn.com/images/characters/p-detective-conan-edogawa-conan.jpg"
-              alt="Clue 1"
-              style={styles.clueImg}
-            />
-            <span style={styles.clueLabel}>#01 นักสืบ</span>
-          </div>
-
-          {/* การ์ดที่ 2: รัน */}
-          <div
-            style={{
-              ...styles.clueCard,
-              transform: "rotate(5deg)",
-              marginTop: "20px",
-            }}
-          >
-            <img
-              src="https://pbs.twimg.com/profile_images/1336306566063935488/Fh_Yp09U_400x400.jpg"
-              alt="Clue 2"
-              style={styles.clueImg}
-            />
-            <span style={styles.clueLabel}>#02 เพื่อนร่วมทาง</span>
-          </div>
-
-          {/* การ์ดที่ 3: ชายชุดดำ */}
-          <div
-            style={{
-              ...styles.clueCard,
-              transform: "rotate(-5deg)",
-              marginTop: "-10px",
-            }}
-          >
-            <img
-              src="https://img-fotki.yandex.ru/get/9162/165217433.9/0_ba01c_b59b5816_orig.jpg"
-              alt="Clue 3"
-              style={styles.clueImg}
-            />
-            <span style={styles.clueLabel}>#03 เป้าหมาย</span>
-          </div>
+        <div style={{ display: "flex", gap: "15px", marginBottom: "40px" }}>
+          <div style={styles.clueCard}>#01 การสังเกต</div>
+          <div style={styles.clueCard}>#02 บันทึกเบาะแส</div>
+          <div style={styles.clueCard}>#03 รวบรวมหลักฐาน</div>
         </div>
 
-        <h1>"รวบรวมเบาะแสงานของคุณ"</h1>
-        <p>ไขคดีงานของคุณให้สำเร็จด้วย TaskFlow</p>
+        <h1
+          style={{ fontWeight: "bold", fontSize: "36px", marginBottom: "10px" }}
+        >
+          "รวบรวมเบาะแสงานของคุณ"
+        </h1>
+        <p style={{ fontSize: "18px", opacity: 0.8 }}>
+          ไขคดีงานของคุณให้สำเร็จด้วย{" "}
+          <span style={{ fontWeight: "bold", color: "#FFD700" }}>TaskFlow</span>
+        </p>
       </div>
 
-      {/* ฝั่งขวา: ฟอร์ม Login */}
       <div style={styles.rightSide}>
         <div style={styles.formBox}>
-          <div style={{ fontSize: "50px" }}>👓</div>
+          <div style={{ fontSize: "60px", marginBottom: "10px" }}>🕵️‍♂️</div>
           <h2 style={styles.title}>DETECTIVE LOGIN</h2>
+          <p style={{ color: "#CCC", marginBottom: "30px" }}>
+            "ความจริงมีเพียงหนึ่งเดียวเท่านั้น"
+          </p>
+
           <form onSubmit={handleLogin}>
             <input
               style={styles.input}
@@ -190,17 +147,20 @@ export default function Login() {
               required
             />
             <button style={styles.button} type="submit" disabled={isLoading}>
-              {isLoading ? "กำลังตรวจสอบเบาะแส..." : "ถอดรหัสเข้าสู่ระบบ"}
+              {isLoading ? "กำลังตรวจสอบหลักฐาน..." : "ถอดรหัสเข้าสู่ระบบ"}
             </button>
           </form>
-          <p style={{ marginTop: "30px" }}>
+
+          <p style={{ marginTop: "35px", fontSize: "15px" }}>
             ยังไม่ได้ลงทะเบียนนักสืบ?{" "}
             <Link
               to="/register"
               style={{
-                color: "#C62828",
+                color: "#FFD700",
                 fontWeight: "bold",
                 textDecoration: "none",
+                borderBottom: "2px solid #FFD700",
+                paddingBottom: "2px",
               }}
             >
               สมัครสมาชิก

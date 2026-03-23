@@ -36,144 +36,103 @@ export default function Register() {
       height: "100vh",
       display: "flex",
       fontFamily: "'Kanit', sans-serif",
+      backgroundColor: "#1C1C1C",
+      color: "#EEE",
     },
     leftSide: {
       flex: 1,
-      backgroundColor: "#C62828",
+      backgroundColor: "#2B2B2B",
       display: "flex",
       flexDirection: "column",
       justifyContent: "center",
       alignItems: "center",
-      color: "white",
       padding: "40px",
-      backgroundImage:
-        "linear-gradient(rgba(198, 40, 40, 0.9), rgba(198, 40, 40, 0.9)), url('https://wallpaperaccess.com/full/1594956.jpg')",
-      backgroundSize: "cover",
+      boxShadow: "inset 0 0 50px rgba(0,0,0,0.7)",
     },
     rightSide: {
       flex: 1,
       display: "flex",
       justifyContent: "center",
       alignItems: "center",
-      backgroundColor: "#FFFFFF",
+      backgroundColor: "#333",
     },
     formBox: {
       width: "100%",
       maxWidth: "400px",
       padding: "40px",
       textAlign: "center",
+      backgroundColor: "#1E1E1E",
+      borderRadius: "10px",
+      boxShadow: "0 8px 20px rgba(0,0,0,0.6)",
     },
     input: {
       width: "100%",
       padding: "15px",
       margin: "10px 0",
       borderRadius: "8px",
-      border: "2px solid #eee",
+      border: "2px solid #555",
+      backgroundColor: "#2B2B2B",
+      color: "#EEE",
       fontSize: "16px",
+      outline: "none",
     },
     button: {
       width: "100%",
       padding: "15px",
-      backgroundColor: "#002B5B",
-      color: "white",
+      backgroundColor: "#FFD700",
+      color: "#1C1C1C",
       border: "none",
       borderRadius: "8px",
       cursor: "pointer",
       fontWeight: "bold",
       fontSize: "18px",
       marginTop: "20px",
+      boxShadow: "0 4px 10px rgba(255,215,0,0.3)",
     },
-    // สไตล์สำหรับการ์ดเบาะแส
     clueCard: {
-      width: "180px",
-      height: "180px",
-      backgroundColor: "#fff",
+      width: "120px",
+      height: "120px",
+      backgroundColor: "#444",
       borderRadius: "10px",
-      padding: "10px",
-      boxShadow: "0 10px 20px rgba(0,0,0,0.3)",
-      position: "relative",
       display: "flex",
       justifyContent: "center",
       alignItems: "center",
-      overflow: "hidden",
-      border: "3px solid #fff",
-    },
-    clueImg: {
-      width: "100%",
-      height: "100%",
-      objectFit: "cover",
-      borderRadius: "5px",
-    },
-    clueLabel: {
-      position: "absolute",
-      bottom: "10px",
-      left: "10px",
-      backgroundColor: "rgba(0, 43, 91, 0.8)", // เปลี่ยนเป็นน้ำเงินสำหรับหน้าสมัคร
-      color: "white",
-      padding: "2px 8px",
-      borderRadius: "5px",
-      fontSize: "12px",
       fontWeight: "bold",
+      fontSize: "14px",
+      color: "#FFD700",
+      margin: "10px",
+      boxShadow: "0 4px 10px rgba(0,0,0,0.5)",
+      textAlign: "center",
+      padding: "10px",
     },
   };
 
   return (
     <div style={styles.container}>
       <div style={styles.leftSide}>
-        <div style={{ display: "flex", gap: "20px", marginBottom: "30px" }}>
-          {/* การ์ดที่ 1: โคนัน (ไขคดี) */}
-          <div style={{ ...styles.clueCard, transform: "rotate(5deg)" }}>
-            <img
-              src="https://img1.nanapi.jp/link_article_image/7960/7960_8.jpg"
-              alt="Clue 1"
-              style={styles.clueImg}
-            />
-            <span style={styles.clueLabel}>#01 ไขคดี</span>
-          </div>
-
-          {/* การ์ดที่ 2: รันและโคนัน (เพื่อนร่วมทาง) */}
-          <div
-            style={{
-              ...styles.clueCard,
-              transform: "rotate(-10deg)",
-              marginTop: "20px",
-            }}
-          >
-            <img
-              src="https://manga.tokyo/wp-content/uploads/2019/01/5c3303d86f7e8.jpg"
-              alt="Clue 2"
-              style={styles.clueImg}
-            />
-            <span style={styles.clueLabel}>#02 เพื่อนร่วมทาง</span>
-          </div>
-
-          {/* การ์ดที่ 3: โคนันตกใจ (เบาะแสใหม่) */}
-          <div
-            style={{
-              ...styles.clueCard,
-              transform: "rotate(10deg)",
-              marginTop: "-10px",
-            }}
-          >
-            <img
-              src="https://f.image.geki.jp/data/image/news/256000/255018/news_255018_1.jpg"
-              alt="Clue 3"
-              style={styles.clueImg}
-            />
-            <span style={styles.clueLabel}>#03 เบาะแสใหม่</span>
-          </div>
+        <div style={{ display: "flex", gap: "15px", marginBottom: "40px" }}>
+          <div style={styles.clueCard}>#01 ไขคดี</div>
+          <div style={styles.clueCard}>#02 เพื่อนร่วมทาง</div>
+          <div style={styles.clueCard}>#03 เบาะแสใหม่</div>
         </div>
 
-        <h1>"เริ่มบันทึกคดีใหม่"</h1>
-        <p>สมัครสมาชิกเพื่อเข้าถึงฐานข้อมูลนักสืบ</p>
+        <h1
+          style={{ fontWeight: "bold", fontSize: "36px", marginBottom: "10px" }}
+        >
+          "เริ่มบันทึกคดีใหม่"
+        </h1>
+        <p style={{ fontSize: "18px", opacity: 0.8 }}>
+          สมัครสมาชิกเพื่อเข้าถึงฐานข้อมูลนักสืบ
+        </p>
       </div>
 
       <div style={styles.rightSide}>
         <div style={styles.formBox}>
-          <div style={{ fontSize: "50px" }}>🕵️‍♂️</div>
-          <h2 style={{ color: "#002B5B", fontSize: "32px", fontWeight: "800" }}>
+          <div style={{ fontSize: "50px", marginBottom: "10px" }}>🕵️‍♂️</div>
+          <h2 style={{ color: "#FFD700", fontSize: "32px", fontWeight: "800" }}>
             REGISTER
           </h2>
+
           <form onSubmit={handleSubmit}>
             <input
               style={styles.input}
@@ -201,12 +160,13 @@ export default function Register() {
               {isLoading ? "กำลังส่งข้อมูล..." : "เข้าร่วมกองกำลังนักสืบ"}
             </button>
           </form>
+
           <p style={{ marginTop: "30px" }}>
             มีบัญชีแล้ว?{" "}
             <Link
               to="/login"
               style={{
-                color: "#002B5B",
+                color: "#FFD700",
                 fontWeight: "bold",
                 textDecoration: "none",
               }}
